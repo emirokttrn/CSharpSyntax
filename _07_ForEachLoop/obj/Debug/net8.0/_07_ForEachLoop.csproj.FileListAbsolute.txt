@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/bin/Debug/net8.0/_07_ForEachLoop
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/bin/Debug/net8.0/_07_ForEachLoop.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/bin/Debug/net8.0/_07_ForEachLoop.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/bin/Debug/net8.0/_07_ForEachLoop.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/bin/Debug/net8.0/_07_ForEachLoop.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/_07_ForEachLoop.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/_07_ForEachLoop.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/_07_ForEachLoop.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/_07_ForEachLoop.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/_07_ForEachLoop.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/refint/_07_ForEachLoop.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/_07_ForEachLoop.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/_07_ForEachLoop.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_07_ForEachLoop/obj/Debug/net8.0/ref/_07_ForEachLoop.dll

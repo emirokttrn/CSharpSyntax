@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/bin/Debug/net8.0/_10_ExceptionHandling
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/bin/Debug/net8.0/_10_ExceptionHandling.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/bin/Debug/net8.0/_10_ExceptionHandling.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/bin/Debug/net8.0/_10_ExceptionHandling.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/bin/Debug/net8.0/_10_ExceptionHandling.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/_10_ExceptionHandling.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/_10_ExceptionHandling.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/_10_ExceptionHandling.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/_10_ExceptionHandling.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/_10_ExceptionHandling.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/refint/_10_ExceptionHandling.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/_10_ExceptionHandling.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/_10_ExceptionHandling.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_10_ExceptionHandling/obj/Debug/net8.0/ref/_10_ExceptionHandling.dll

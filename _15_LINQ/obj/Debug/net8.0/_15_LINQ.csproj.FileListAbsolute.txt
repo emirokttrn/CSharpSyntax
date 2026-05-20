@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/bin/Debug/net8.0/_15_LINQ
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/bin/Debug/net8.0/_15_LINQ.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/bin/Debug/net8.0/_15_LINQ.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/bin/Debug/net8.0/_15_LINQ.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/bin/Debug/net8.0/_15_LINQ.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/_15_LINQ.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/_15_LINQ.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/_15_LINQ.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/_15_LINQ.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/_15_LINQ.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/refint/_15_LINQ.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/_15_LINQ.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/_15_LINQ.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_15_LINQ/obj/Debug/net8.0/ref/_15_LINQ.dll

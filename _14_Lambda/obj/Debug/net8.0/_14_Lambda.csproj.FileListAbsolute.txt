@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/bin/Debug/net8.0/_14_Lambda
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/bin/Debug/net8.0/_14_Lambda.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/bin/Debug/net8.0/_14_Lambda.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/bin/Debug/net8.0/_14_Lambda.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/bin/Debug/net8.0/_14_Lambda.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/_14_Lambda.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/_14_Lambda.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/_14_Lambda.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/_14_Lambda.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/_14_Lambda.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/refint/_14_Lambda.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/_14_Lambda.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/_14_Lambda.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_14_Lambda/obj/Debug/net8.0/ref/_14_Lambda.dll

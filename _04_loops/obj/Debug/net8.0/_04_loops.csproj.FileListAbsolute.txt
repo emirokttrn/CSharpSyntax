@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/bin/Debug/net8.0/_04_loops
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/bin/Debug/net8.0/_04_loops.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/bin/Debug/net8.0/_04_loops.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/bin/Debug/net8.0/_04_loops.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/bin/Debug/net8.0/_04_loops.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/_04_loops.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/_04_loops.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/_04_loops.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/_04_loops.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/_04_loops.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/refint/_04_loops.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/_04_loops.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/_04_loops.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_04_loops/obj/Debug/net8.0/ref/_04_loops.dll

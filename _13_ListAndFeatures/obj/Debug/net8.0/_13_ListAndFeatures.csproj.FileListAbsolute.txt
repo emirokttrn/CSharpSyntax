@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/bin/Debug/net8.0/_13_ListAndFeatures
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/bin/Debug/net8.0/_13_ListAndFeatures.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/bin/Debug/net8.0/_13_ListAndFeatures.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/bin/Debug/net8.0/_13_ListAndFeatures.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/bin/Debug/net8.0/_13_ListAndFeatures.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/_13_ListAndFeatures.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/_13_ListAndFeatures.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/_13_ListAndFeatures.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/_13_ListAndFeatures.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/_13_ListAndFeatures.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/refint/_13_ListAndFeatures.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/_13_ListAndFeatures.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/_13_ListAndFeatures.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_13_ListAndFeatures/obj/Debug/net8.0/ref/_13_ListAndFeatures.dll

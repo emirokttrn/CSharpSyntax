@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/bin/Debug/net8.0/_06_arrays
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/bin/Debug/net8.0/_06_arrays.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/bin/Debug/net8.0/_06_arrays.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/bin/Debug/net8.0/_06_arrays.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/bin/Debug/net8.0/_06_arrays.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/_06_arrays.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/_06_arrays.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/_06_arrays.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/_06_arrays.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/_06_arrays.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/refint/_06_arrays.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/_06_arrays.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/_06_arrays.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_06_arrays/obj/Debug/net8.0/ref/_06_arrays.dll

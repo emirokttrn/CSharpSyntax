@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/bin/Debug/net8.0/_12.3_OOPthirdLesson
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/bin/Debug/net8.0/_12.3_OOPthirdLesson.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/bin/Debug/net8.0/_12.3_OOPthirdLesson.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/bin/Debug/net8.0/_12.3_OOPthirdLesson.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/bin/Debug/net8.0/_12.3_OOPthirdLesson.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/_12.3_OOPthirdLesson.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/_12.3_OOPthirdLesson.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/_12.3_OOPthirdLesson.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/_12.3_OOPthirdLesson.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/_12.3_OOPthirdLesson.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/refint/_12.3_OOPthirdLesson.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/_12.3_OOPthirdLesson.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/_12.3_OOPthirdLesson.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.3_OOPthirdLesson/obj/Debug/net8.0/ref/_12.3_OOPthirdLesson.dll

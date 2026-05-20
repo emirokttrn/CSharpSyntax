@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/bin/Debug/net8.0/_03_makingdecision
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/bin/Debug/net8.0/_03_makingdecision.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/bin/Debug/net8.0/_03_makingdecision.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/bin/Debug/net8.0/_03_makingdecision.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/bin/Debug/net8.0/_03_makingdecision.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/_03_makingdecision.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/_03_makingdecision.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/_03_makingdecision.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/_03_makingdecision.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/_03_makingdecision.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/refint/_03_makingdecision.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/_03_makingdecision.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/_03_makingdecision.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_03_makingdecision/obj/Debug/net8.0/ref/_03_makingdecision.dll

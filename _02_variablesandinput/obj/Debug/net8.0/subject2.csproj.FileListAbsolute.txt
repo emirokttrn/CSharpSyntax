@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/bin/Debug/net8.0/subject2
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/bin/Debug/net8.0/subject2.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/bin/Debug/net8.0/subject2.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/bin/Debug/net8.0/subject2.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/bin/Debug/net8.0/subject2.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/subject2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/subject2.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/subject2.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/subject2.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/subject2.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/refint/subject2.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/subject2.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/subject2.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/subject2/obj/Debug/net8.0/ref/subject2.dll

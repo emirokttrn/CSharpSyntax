@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/bin/Debug/net8.0/_05_loopswithstars
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/bin/Debug/net8.0/_05_loopswithstars.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/bin/Debug/net8.0/_05_loopswithstars.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/bin/Debug/net8.0/_05_loopswithstars.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/bin/Debug/net8.0/_05_loopswithstars.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/_05_loopswithstars.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/_05_loopswithstars.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/_05_loopswithstars.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/_05_loopswithstars.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/_05_loopswithstars.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/refint/_05_loopswithstars.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/_05_loopswithstars.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/_05_loopswithstars.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_05_loopswithstars/obj/Debug/net8.0/ref/_05_loopswithstars.dll

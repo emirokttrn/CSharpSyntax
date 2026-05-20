@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/bin/Debug/net8.0/_02_variablesandinput
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/bin/Debug/net8.0/_02_variablesandinput.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/bin/Debug/net8.0/_02_variablesandinput.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/bin/Debug/net8.0/_02_variablesandinput.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/bin/Debug/net8.0/_02_variablesandinput.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/_02_variablesandinput.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/_02_variablesandinput.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/_02_variablesandinput.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/_02_variablesandinput.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/_02_variablesandinput.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/refint/_02_variablesandinput.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/_02_variablesandinput.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/_02_variablesandinput.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_02_variablesandinput/obj/Debug/net8.0/ref/_02_variablesandinput.dll

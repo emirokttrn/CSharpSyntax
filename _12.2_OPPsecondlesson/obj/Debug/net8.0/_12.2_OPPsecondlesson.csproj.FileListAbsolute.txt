@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/bin/Debug/net8.0/_12.2_OPPsecondlesson
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/bin/Debug/net8.0/_12.2_OPPsecondlesson.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/bin/Debug/net8.0/_12.2_OPPsecondlesson.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/bin/Debug/net8.0/_12.2_OPPsecondlesson.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/bin/Debug/net8.0/_12.2_OPPsecondlesson.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/_12.2_OPPsecondlesson.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/_12.2_OPPsecondlesson.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/_12.2_OPPsecondlesson.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/_12.2_OPPsecondlesson.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/_12.2_OPPsecondlesson.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/refint/_12.2_OPPsecondlesson.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/_12.2_OPPsecondlesson.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/_12.2_OPPsecondlesson.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_12.2_OPPsecondlesson/obj/Debug/net8.0/ref/_12.2_OPPsecondlesson.dll

@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/bin/Debug/net8.0/_11_StringMethods
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/bin/Debug/net8.0/_11_StringMethods.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/bin/Debug/net8.0/_11_StringMethods.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/bin/Debug/net8.0/_11_StringMethods.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/bin/Debug/net8.0/_11_StringMethods.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/_11_StringMethods.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/_11_StringMethods.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/_11_StringMethods.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/_11_StringMethods.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/_11_StringMethods.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/refint/_11_StringMethods.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/_11_StringMethods.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/_11_StringMethods.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_11_StringMethods/obj/Debug/net8.0/ref/_11_StringMethods.dll

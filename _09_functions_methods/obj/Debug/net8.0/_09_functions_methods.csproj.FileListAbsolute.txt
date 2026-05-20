@@ -1,0 +1,14 @@
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/bin/Debug/net8.0/_09_functions_methods
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/bin/Debug/net8.0/_09_functions_methods.deps.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/bin/Debug/net8.0/_09_functions_methods.runtimeconfig.json
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/bin/Debug/net8.0/_09_functions_methods.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/bin/Debug/net8.0/_09_functions_methods.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/_09_functions_methods.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/_09_functions_methods.AssemblyInfoInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/_09_functions_methods.AssemblyInfo.cs
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/_09_functions_methods.csproj.CoreCompileInputs.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/_09_functions_methods.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/refint/_09_functions_methods.dll
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/_09_functions_methods.pdb
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/_09_functions_methods.genruntimeconfig.cache
+/Users/emirokttrn/RiderProjects/egitimserisi/_09_functions_methods/obj/Debug/net8.0/ref/_09_functions_methods.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "_12.3_OOPthirdLesson/1.0.0": {
+        "runtime": {
+          "_12.3_OOPthirdLesson.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "_12.3_OOPthirdLesson/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
